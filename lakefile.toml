@@ -1,0 +1,34 @@
+name = "RobinLagariasOnGRH"
+version = "0.1.0"
+defaultTargets = ["RobinLagariasOnGRH"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+
+[[require]]
+name = "GRH"
+git = "https://github.com/lsernau/grh-lean"
+rev = "72fead102f663d5c7a407964a13dc0cf9d977207"
+subDir = "grh-compact"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+[[require]]
+name = "leancert"
+git = "https://github.com/alerad/leancert.git"
+rev = "d3e7f686eb6bfdcbb987eeb931c0bab953e8f43e"
+
+[[require]]
+name = "LeanArchitect"
+git = "https://github.com/hanwenzhu/LeanArchitect.git"
+rev = "9f3bb53916b9d6fa05b7777389e1844f82b1c9a6"
+
+# Every module of the closure is a build target (globs), not only those the root reaches.
+[[lean_lib]]
+name = "RobinLagariasOnGRH"
+roots = ["RobinLagariasOnGRH"]
+globs = ["RobinLagariasOnGRH", "FCRhsGRHRobin", "FCRobinLagarias", "FCRhsGRHRobin.+", "FCRobinLagarias.+", "LeanClassics.+", "PrimeNumberTheoremAnd.+", "Robin1984.+"]
