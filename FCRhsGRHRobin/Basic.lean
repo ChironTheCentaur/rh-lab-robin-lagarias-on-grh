@@ -8,7 +8,7 @@ google-deepmind/formal-conjectures, FormalConjectures/Paper/RiemannHypothesisEqu
 (Copyright The Formal Conjectures Authors, Apache License, Version 2.0); the pinned file is in controls/fc_pin/.
 -/
 import FCRobinLagarias
-import Main
+import OAI.NumberTheory.ExtendedRiemannHypothesis.FormalConjectures
 
 /-!
 # formal-conjectures' five `_rhs` statements, RESTING ON GRH (label RESTS_ON_GRH, see rh/RESTS_ON_GRH.md)
@@ -45,13 +45,13 @@ namespace RiemannHypothesis
 theorem robin_criterion_rhs {n : ℕ} (hn : n > 5040) :
     σ 1 n < exp eulerMascheroniConstant * n * log (log n) := by
 -- FC-VERBATIM-END
-  exact robin_criterion.1 _root_.riemannHypothesis n hn
+  exact robin_criterion.1 OAI.NumberTheory.ExtendedRiemannHypothesis.riemannHypothesis n hn
 
 -- FC-VERBATIM-BEGIN rhs_lagarias
 theorem lagarias_criterion_rhs {n : ℕ} (hn : 1 < n) :
     σ 1 n < harmonic n + exp (harmonic n) * log (harmonic n) := by
 -- FC-VERBATIM-END
-  exact lagarias_criterion.1 _root_.riemannHypothesis n hn
+  exact lagarias_criterion.1 OAI.NumberTheory.ExtendedRiemannHypothesis.riemannHypothesis n hn
 
 end RiemannHypothesis
 
